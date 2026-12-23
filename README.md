@@ -30,6 +30,12 @@ The visual engine runs independently of speech. It selects a movement from a lib
 | Linux | Planned |
 | macOS | Longer-term plan |
 
+## Feedback and contact
+
+[Discussions](https://github.com/Alexish-AI/alexish-desktop/discussions) · [Ask a question](https://github.com/Alexish-AI/alexish-desktop/discussions/new?category=q-a) · [Suggest an idea](https://github.com/Alexish-AI/alexish-desktop/discussions/new?category=ideas) · [Report a bug](https://github.com/Alexish-AI/alexish-desktop/issues/new)
+
+For private inquiries and business proposals, email [contact@alexish.ru](mailto:contact@alexish.ru).
+
 ---
 
 *Alexish Desktop is proprietary commercial software. This repository contains the project overview. The source code and character assets remain private.*
