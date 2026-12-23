@@ -1,48 +1,37 @@
 # Alexish Desktop
 
-### Give your AI a physical presence.
+**English** · [Русский](README.ru.md)  |  [Alexish AI](https://github.com/Alexish-AI)
 
-Alexish Desktop is a next-generation photorealistic desktop AI companion designed to bring artificial intelligence beyond the traditional chat window.
+Alexish Desktop is an AI companion that appears on your desktop as a photorealistic, full-body character. The character can change posture and express emotion without saying a word.
 
-## Key features
+**Status** · Working visual engine prototype. The first public release is in development for Windows.
 
-- Photorealistic full-body desktop characters
-- Real-time playback without neural GPU inference
-- Independent nonverbal communication
-- Natural movements and emotional reactions
-- Local and cloud LLM integration
-- Long-term memory and customizable personality
-- Bounded RAM consumption
-- Privacy-first architecture
-- Fully offline operation with local AI models
+## Between replies
 
-## Target platforms
+> You pause to check a design before continuing the conversation. The character shifts their weight, settles into a new pose and waits while you work.
+
+The visual engine runs independently of speech. It selects a movement from a library of prepared clips and finds a transition from the current pose.
+
+## How playback works
+
+- The Windows client displays the character against a transparent background. You can drag the character to another part of the screen.
+- The CPU plays the clips in real time. Playback requires no GPU inference or live video generation.
+- A cache with a fixed memory budget holds the clips needed for playback. The full library stays on disk.
+
+## What’s planned
+
+- Connect a local or cloud language model. With a local model, you’ll be able to chat offline without sending messages to a cloud service.
+- Give the companion long-term memory and a personality you can customize.
+- Support English and Russian.
 
 | Platform | Status |
-|----------|--------|
-| Windows | Active development |
+| --- | --- |
+| Windows | In active development |
 | Linux | Planned |
-| macOS | Future support |
+| macOS | Longer-term plan |
 
-## Languages
+---
 
-- English
-- Russian
+*Alexish Desktop is proprietary commercial software. This repository contains the project overview. The source code and character assets remain private.*
 
-## Project status
-
-**Currently in active development.**
-
-A working visual engine prototype is already operational.
-The first public release is under development.
-
-## License
-
-Proprietary commercial software.
-
-Copyright © 2026 Alexish AI.
-All rights reserved.
-
-## Official website
-
-https://alexish.ru
+[Official website](https://alexish.ru) · Copyright © 2026 Alexish AI. All rights reserved.
