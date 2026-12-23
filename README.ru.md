@@ -30,6 +30,12 @@ Alexish Desktop — ИИ-компаньон в образе фотореалис
 | Linux | В планах |
 | macOS | В долгосрочных планах |
 
+## Обратная связь
+
+[Форум](https://github.com/Alexish-AI/alexish-desktop/discussions) · [Задать вопрос](https://github.com/Alexish-AI/alexish-desktop/discussions/new?category=q-a) · [Предложить идею](https://github.com/Alexish-AI/alexish-desktop/discussions/new?category=ideas) · [Сообщить об ошибке](https://github.com/Alexish-AI/alexish-desktop/issues/new)
+
+По личным вопросам и предложениям о сотрудничестве пишите на [contact@alexish.ru](mailto:contact@alexish.ru).
+
 ---
 
 *Alexish Desktop — коммерческая программа с закрытым исходным кодом. Здесь опубликовано только описание проекта. Библиотеки клипов в репозиторий не входят.*
